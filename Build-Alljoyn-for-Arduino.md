@@ -5,3 +5,8 @@
 * Atmel Software Framework ([link](http://www.atmel.com/tools/AVRSOFTWAREFRAMEWORK.aspx))
 * Python (Python 2.x required)
 * SCons (latest version)
+
+## Configuring the Project Environment
+* Get TCL for Arduino Due
+** git clone https://git.allseenalliance.org/gerrit/core/ajtcl.git
+* Set up environment variables
