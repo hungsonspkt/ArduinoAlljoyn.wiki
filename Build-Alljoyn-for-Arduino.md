@@ -10,8 +10,8 @@
 * Get TCL for Arduino Due
 `git clone https://git.allseenalliance.org/gerrit/core/ajtcl.git`
 * Set up environment variables
-`Environment Variables`
-`FREE_RTOS_DIR`
-`ATMEL_DIR`
-`ARM_TOOLCHAIN_DIR`
-`C:\Python27; C:\Python27\Scripts`
+`Environment Variables
+FREE_RTOS_DIR
+ATMEL_DIR
+ARM_TOOLCHAIN_DIR
+C:\Python27; C:\Python27\Scripts`
