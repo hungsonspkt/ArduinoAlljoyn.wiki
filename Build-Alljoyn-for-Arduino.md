@@ -8,5 +8,5 @@
 
 ## Configuring the Project Environment
 * Get TCL for Arduino Due
-** git clone https://git.allseenalliance.org/gerrit/core/ajtcl.git
+* * git clone https://git.allseenalliance.org/gerrit/core/ajtcl.git
 * Set up environment variables
