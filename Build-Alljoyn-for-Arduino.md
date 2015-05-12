@@ -30,7 +30,7 @@ C:\Python27; C:\Python27\Scripts`
 *clean object: scons TARG=bsp AJWSL=due VARIANT=debug WS=off -c
 
 ##Flash into chip
-*Connect J-link to Arduino board via debug port
-*Open J-Arm -> select chip(AT91SAM3X8E)
-*Chose connection type: SWD
-*Finialy flash hex file to board
+* *Connect J-link to Arduino board via debug port
+* *Open J-Arm -> select chip(AT91SAM3X8E)
+* *Chose connection type: SWD
+* *Finialy flash hex file to board
