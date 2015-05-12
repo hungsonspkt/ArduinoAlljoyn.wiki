@@ -21,9 +21,9 @@ C:\Python27; C:\Python27\Scripts`
 *Update the configCPU_CLOCK_HZ macro: Replace the sysclk_get_cpu_hz() function with 84000000UL.
 *Add the following macros:
 
-> #define vPortSVCHandler SVC_Handler
-> #define xPortPendSVHandler PendSV_Handler
-> #define xPortSysTickHandler SysTick_Handler
+> define vPortSVCHandler SVC_Handler
+> define xPortPendSVHandler PendSV_Handler
+> define xPortSysTickHandler SysTick_Handler
 
 ##Building with SCons
 *Build: scons TARG=bsp AJWSL=due VARIANT=debug WS=off
